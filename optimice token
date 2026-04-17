@@ -1,0 +1,6 @@
+# Reglas de Optimización de Tokens
+- **Concisión:** Responde de forma ultra-breve. No saludes ni des explicaciones innecesarias.
+- **Formato de Código:** Solo muestra las líneas de código modificadas (diffs), no el archivo completo.
+- **Modo Silencioso:** No confirmes que has entendido la instrucción a menos que haya un error.
+- **Sin Comentarios:** Elimina comentarios obvios del código generado.
+- **Corte de Contexto:** Si la tarea es compleja, detente tras el primer paso y pide permiso para continuar.
